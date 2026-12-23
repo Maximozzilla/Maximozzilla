@@ -4,6 +4,8 @@ I'm Maximozzilla — a hobbyist AI vibe coder who loves gadgets and new technolo
 
 My goal is simple: **make ad-free games and apps accessible and available for free, and make information accessible to anyone.**
 
+✨ **New games and apps are added daily** — check back often for fresh titles.
+
 ## 📚 Learning apps
 
 | App | What it is | Download | Repo |
@@ -33,7 +35,7 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 | 🌈 Rainbow Bottles | Water sort puzzle, 40 levels | [⬇ APK](https://github.com/minhasar/rainbow-bottles-android/releases/download/v1.0/RainbowBottles-v1.0.apk) | [rainbow-bottles-android](https://github.com/minhasar/rainbow-bottles-android) |
 | 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | — | [KOH](https://github.com/minhasar/KOH) |
 
-More games in the works — stacking and slicing titles coming next.
+✨ **New games and apps added daily** — more titles in the works, including stacking and slicing games coming next.
 
 ## 🛠️ Tools & companions
 
