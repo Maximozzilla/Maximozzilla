@@ -38,6 +38,8 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 | 🧁 Tiny Bakery | Idle clicker bakery, 18 goals + prestige | [⬇ APK](https://github.com/minhasar/tiny-bakery-android/releases/download/v1.0/TinyBakery-v1.0.apk) | [tiny-bakery-android](https://github.com/minhasar/tiny-bakery-android) |
 | 🃏 Pair Parade | Memory match, 24 levels, relaxed + timed | [⬇ APK](https://github.com/minhasar/pair-parade-android/releases/download/v1.0/PairParade-v1.0.apk) | [pair-parade-android](https://github.com/minhasar/pair-parade-android) |
 | 💎 Gem Sweep | Logic puzzle, 15 levels, daily board | [⬇ APK](https://github.com/minhasar/gem-sweep-android/releases/download/v1.0/GemSweep-v1.0.apk) | [gem-sweep-android](https://github.com/minhasar/gem-sweep-android) |
+| 🏴‍☠️ Catapult Cove | Physics catapult, 30 levels, toppling forts | [⬇ APK](https://github.com/minhasar/catapult-cove-android/releases/download/v1.0/CatapultCove-v1.0.apk) | [catapult-cove-android](https://github.com/minhasar/catapult-cove-android) |
+| 🏀 Hoop Hero | Basketball flick shots, 24 courts, swish streaks | [⬇ APK](https://github.com/minhasar/hoop-hero-android/releases/download/v1.0/HoopHero-v1.0.apk) | [hoop-hero-android](https://github.com/minhasar/hoop-hero-android) |
 | 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | — | [KOH](https://github.com/minhasar/KOH) |
 
 ✨ **New games and apps added daily** — check back often for fresh titles.
