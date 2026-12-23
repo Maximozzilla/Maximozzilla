@@ -23,7 +23,7 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 
 | Game | Genre | Download | Repo |
 |---|---|---|---|
-| 🎹 Piano Tiles | Rhythm, 70 fast songs | [⬇ APK](https://github.com/minhasar/piano-tiles-android/releases/download/v3.1/PianoTiles-v3.1.apk) | [piano-tiles-android](https://github.com/minhasar/piano-tiles-android) |
+| 🎹 Piano Tiles | Rhythm, 40 songs — Classical Masters + CC Licensed | [⬇ APK](https://github.com/minhasar/piano-tiles-android/releases/download/v4.0/PianoTiles-v4.0.apk) | [piano-tiles-android](https://github.com/minhasar/piano-tiles-android) |
 | 🏃 Go Run Jr | 3-lane runner, 8 levels | [⬇ APK](https://github.com/minhasar/go-run-jr-android/releases/download/v2.1/GoRunJr-v2.1.apk) | [go-run-jr-android](https://github.com/minhasar/go-run-jr-android) |
 | 💎 Jewel Grove | Match-3, 30 levels | [⬇ APK](https://github.com/minhasar/jewel-grove-android/releases/download/v1.1/JewelGrove-v1.1.apk) | [jewel-grove-android](https://github.com/minhasar/jewel-grove-android) |
 | 🧱 Brick Bash | Brick breaker, 24 levels | [⬇ APK](https://github.com/minhasar/brick-bash-android/releases/download/v1.0/BrickBash-v1.0.apk) | [brick-bash-android](https://github.com/minhasar/brick-bash-android) |
