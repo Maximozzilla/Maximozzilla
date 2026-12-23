@@ -1,6 +1,6 @@
 # Hi, I'm Minhas 👋
 
-Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery, applications and data. Currently exploring Forward Deployed Engineering (AI, customer-facing) and building apps on the side: ad-free games, learning apps and handy tools.
+Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery, applications and data. Currently exploring Forward Deployed Engineering (AI, customer-facing) and building apps on the side: ad-free games and apps, including learning apps and handy tools.
 
 ## 📚 Learning apps
 
@@ -9,9 +9,9 @@ Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery,
 | 🎓 Prof. PM | PMP study aid — lessons, practice questions, weak-spots practice, achievements (offline, no data collected) | [⬇ APK v1.0](https://github.com/minhasar/BesTeam/releases/download/v1.0/ProfPM-v1.0.apk) | [BesTeam](https://github.com/minhasar/BesTeam) |
 | 🏫 ScoolDay | Learning games app for students — XP, levels and game scores, with a small progress backend | [⬇ APK v1.0](https://github.com/minhasar/ScoolDay/releases/download/v1.0/ScoolDay-v1.0.apk) | [ScoolDay](https://github.com/minhasar/ScoolDay) |
 
-## 🎮 NoPop — ad-free games
+## 🎮 NoPop — ad-free games and apps
 
-I'm building **NoPop**: free, ad-free Android games for families.
+I'm building **NoPop**: free, ad-free Android games and apps for families.
 
 > **No ads. No popups. Just play.**
 
@@ -48,6 +48,6 @@ BuddyBoy install: download the zip, extract it, run `Buddy.exe` inside the extra
 
 - 18 years in enterprise IT — delivery, applications and data analysis, workflows and automation
 - PMP® certified, with a Master's in Data Science
-- Hobbyist AI vibe coder — I build AI workflows and agentic tools for automation, plus learning apps and ad-free games
+- Hobbyist AI vibe coder — I build AI workflows and agentic tools for automation, plus ad-free games and apps
 - Love gadgets and new technology
 - Based in Abu Dhabi, UAE
