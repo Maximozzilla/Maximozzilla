@@ -38,11 +38,14 @@ More games in the works — word, sort, stacking and slicing titles coming next.
 | 🐾 BuddyBoy | Desktop pet for Windows (PC) — watches your PC's health and reacts to it | [⬇ Windows zip v1.0.11](https://github.com/minhasar/BuddyBoy/releases/download/v1.0.11/Buddy-1.0.11-windows.zip) | [BuddyBoy](https://github.com/minhasar/BuddyBoy) |
 | 📺 MiLauncher | "Mi Home" Android launcher (landscape, TV-friendly) | — | [MiLauncher](https://github.com/minhasar/MiLauncher) |
 | 📱 PhoneSummary | Phone summary Android app | — | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
+| 🔔 DocAlert | Document scanning app — scans stay on your device | — | [docalert-privacy](https://github.com/minhasar/docalert-privacy) |
 
 BuddyBoy install: download the zip, extract it, run `Buddy.exe` inside the extracted folder.
 
 ## 👤 Background
 
-- Enterprise IT: delivery, applications, data (Oracle, SQL/PL/SQL)
-- Interests: AI deployment, customer-facing engineering, learning apps, gadgets, games
+- 18 years in enterprise IT — delivery, applications and data (Oracle, SQL/PL/SQL)
+- PMP® certified, with a Master's in Data Science
+- Hobbyist AI vibe coder — I build AI workflows and agentic tools for automation, plus learning apps and ad-free games
+- Love gadgets and new technology
 - Based in Abu Dhabi, UAE
