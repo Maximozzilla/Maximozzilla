@@ -12,6 +12,7 @@ My goal is simple: **make ad-free games and apps accessible and available for fr
 |---|---|---|---|
 | 🎓 Prof. PM | PMP study aid — lessons, practice questions, weak-spots practice, achievements (offline, no data collected) | [⬇ APK v1.0](https://github.com/minhasar/BesTeam/releases/download/v1.0/ProfPM-v1.0.apk) | [BesTeam](https://github.com/minhasar/BesTeam) |
 | 🏫 ScoolDay | Learning games app for students — XP, levels and game scores, with a small progress backend | [⬇ APK v1.0](https://github.com/minhasar/ScoolDay/releases/download/v1.0/ScoolDay-v1.0.apk) | [ScoolDay](https://github.com/minhasar/ScoolDay) |
+| ⭐ Star Habits | Kids habit tracker tool — daily stars for reading, homework, brushing and kindness, weekly chart, badges, parent PIN (local-only, no accounts) | [⬇ APK v1.0](https://github.com/minhasar/star-habits-android/releases/download/v1.0/StarHabits-v1.0.apk) | [star-habits-android](https://github.com/minhasar/star-habits-android) |
 
 ## 🎮 NoPop — ad-free games and apps
 
@@ -40,6 +41,7 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 | 💎 Gem Sweep | Logic puzzle, 15 levels, daily board | [⬇ APK](https://github.com/minhasar/gem-sweep-android/releases/download/v1.0/GemSweep-v1.0.apk) | [gem-sweep-android](https://github.com/minhasar/gem-sweep-android) |
 | 🏴‍☠️ Catapult Cove | Physics catapult, 30 levels, toppling forts | [⬇ APK](https://github.com/minhasar/catapult-cove-android/releases/download/v1.0/CatapultCove-v1.0.apk) | [catapult-cove-android](https://github.com/minhasar/catapult-cove-android) |
 | 🏀 Hoop Hero | Basketball flick shots, 24 courts, swish streaks | [⬇ APK](https://github.com/minhasar/hoop-hero-android/releases/download/v1.0/HoopHero-v1.0.apk) | [hoop-hero-android](https://github.com/minhasar/hoop-hero-android) |
+| 🔴 Checkers Cove | Checkers vs computer, 3 difficulties, hints, pass-and-play | [⬇ APK](https://github.com/minhasar/checkers-cove-android/releases/download/v1.0/CheckersCove-v1.0.apk) | [checkers-cove-android](https://github.com/minhasar/checkers-cove-android) |
 | 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | — | [KOH](https://github.com/minhasar/KOH) |
 
 ✨ **New games and apps added daily** — check back often for fresh titles.
