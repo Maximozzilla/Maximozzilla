@@ -1,6 +1,8 @@
 # Hi, I'm Maximozzilla 👋
 
-Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery, applications and data. Currently exploring Forward Deployed Engineering (AI, customer-facing) and building apps on the side: ad-free games and apps, including learning apps and handy tools.
+I'm Maximozzilla — a hobbyist AI vibe coder who loves gadgets and new technology. I build AI workflows and agentic tools for automation, learning apps, and ad-free games and tools, and share them here for anyone to use.
+
+My goal is simple: **make ad-free games and apps accessible and available for free, and make information accessible to anyone.**
 
 ## 📚 Learning apps
 
@@ -44,10 +46,9 @@ More games in the works — stacking and slicing titles coming next.
 
 BuddyBoy install: download the zip, extract it, run `Buddy.exe` inside the extracted folder.
 
-## 👤 Background — Maximozzilla
+## 💡 Interests & goal
 
-- 18 years in enterprise IT — delivery, applications and data analysis, workflows and automation
-- PMP® certified, with a Master's in Data Science
-- Hobbyist AI vibe coder — I build AI workflows and agentic tools for automation, plus ad-free games and apps
+- Hobbyist AI vibe coder — I enjoy experimenting with AI workflows and agentic tools for automation
 - Love gadgets and new technology
-- Based in Abu Dhabi, UAE
+- Build learning apps, handy tools, and ad-free games and apps
+- Ultimate goal: make ad-free games and apps accessible and available for free, and make information accessible to anyone
