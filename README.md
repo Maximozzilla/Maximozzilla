@@ -2,8 +2,6 @@
 
 Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery, applications and data. Currently exploring Forward Deployed Engineering (AI, customer-facing) and building apps on the side: ad-free games, learning apps and handy tools.
 
-🌐 Portfolio: **[minhasar.github.io](https://minhasar.github.io)**
-
 ## 📚 Learning apps
 
 | App | What it is | Repo |
@@ -40,7 +38,6 @@ More games in the works — word, sort, stacking and slicing titles coming next.
 | 🐾 BuddyBoy | Desktop pet for Windows (PC) — watches your PC's health and reacts to it | [⬇ Windows zip v1.0.11](https://github.com/minhasar/BuddyBoy/releases/download/v1.0.11/Buddy-1.0.11-windows.zip) | [BuddyBoy](https://github.com/minhasar/BuddyBoy) |
 | 📺 MiLauncher | "Mi Home" Android launcher (landscape, TV-friendly) | — | [MiLauncher](https://github.com/minhasar/MiLauncher) |
 | 📱 PhoneSummary | Phone summary Android app | — | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
-| 🌐 Portfolio site | Personal site — AI workflows, enterprise systems, Oracle PL/SQL | — | [minhasar.github.io](https://github.com/minhasar/minhasar.github.io) |
 
 BuddyBoy install: download the zip, extract it, run `Buddy.exe` inside the extracted folder.
 
