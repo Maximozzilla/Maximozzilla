@@ -27,9 +27,11 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 | ➡️ Arrow Escape | Arrow puzzle, 30 levels | [⬇ APK](https://github.com/minhasar/arrow-escape-android/releases/download/v1.0/ArrowEscape-v1.0.apk) | [arrow-escape-android](https://github.com/minhasar/arrow-escape-android) |
 | 🀄 Tile Trio | Tile matching, 30 levels | [⬇ APK](https://github.com/minhasar/tile-trio-android/releases/download/v1.0/TileTrio-v1.0.apk) | [tile-trio-android](https://github.com/minhasar/tile-trio-android) |
 | 🫧 Bubble Reef | Bubble shooter, 30 levels | [⬇ APK](https://github.com/minhasar/bubble-reef-android/releases/download/v1.0/BubbleReef-v1.0.apk) | [bubble-reef-android](https://github.com/minhasar/bubble-reef-android) |
+| 🔤 Word Wander | Word crossword, 40 travel levels | [⬇ APK](https://github.com/minhasar/word-wander-android/releases/download/v1.0/WordWander-v1.0.apk) | [word-wander-android](https://github.com/minhasar/word-wander-android) |
+| 🌈 Rainbow Bottles | Water sort puzzle, 40 levels | [⬇ APK](https://github.com/minhasar/rainbow-bottles-android/releases/download/v1.0/RainbowBottles-v1.0.apk) | [rainbow-bottles-android](https://github.com/minhasar/rainbow-bottles-android) |
 | 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | — | [KOH](https://github.com/minhasar/KOH) |
 
-More games in the works — word, sort, stacking and slicing titles coming next.
+More games in the works — stacking and slicing titles coming next.
 
 ## 🛠️ Tools & companions
 
