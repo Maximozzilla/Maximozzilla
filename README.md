@@ -37,7 +37,7 @@ More games in the works — word, sort, stacking and slicing titles coming next.
 |---|---|---|---|
 | 🐾 BuddyBoy | Desktop pet for Windows (PC) — watches your PC's health and reacts to it | [⬇ Windows zip v1.0.11](https://github.com/minhasar/BuddyBoy/releases/download/v1.0.11/Buddy-1.0.11-windows.zip) | [BuddyBoy](https://github.com/minhasar/BuddyBoy) |
 | 📺 MiLauncher | "Mi Home" Android launcher (landscape, TV-friendly) | — | [MiLauncher](https://github.com/minhasar/MiLauncher) |
-| 📱 PhoneSummary | Phone summary Android app | — | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
+| 📱 PhoneSummary | Phone summary Android app — battery, storage, memory, network and device info | [⬇ APK v1.0](https://github.com/minhasar/PhoneSummary/releases/download/v1.0/PhoneSummary-v1.0.apk) | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
 | 🔔 DocAlert | Document scanning app — scans stay on your device | — | [docalert-privacy](https://github.com/minhasar/docalert-privacy) |
 
 BuddyBoy install: download the zip, extract it, run `Buddy.exe` inside the extracted folder.
