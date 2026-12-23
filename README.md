@@ -10,7 +10,6 @@ Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery,
 |---|---|---|
 | 🎓 Prof. PM | PMP study aid — lessons, practice questions, weak-spots practice, achievements (offline, no data collected) | [BesTeam](https://github.com/minhasar/BesTeam) |
 | 🏫 ScoolDay | Learning games app for students — XP, levels and game scores, with a small progress backend | [ScoolDay](https://github.com/minhasar/ScoolDay) |
-| 🧠 Learning | Python learning projects — ML basics (regression, random forest), calculator, currency and metal-price experiments | [Learning](https://github.com/minhasar/Learning) |
 
 ## 🎮 NoPop — ad-free games
 
