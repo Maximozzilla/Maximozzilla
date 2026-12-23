@@ -18,19 +18,19 @@ I'm building **NoPop**: free, ad-free Android games for families.
 
 > **No ads. No popups. Just play.**
 
-Start at the hub: **[github.com/minhasar/nopop](https://github.com/minhasar/nopop)**
+Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/nopop/)** · Hub: **[github.com/minhasar/nopop](https://github.com/minhasar/nopop)**
 
-| Game | Genre | Repo |
-|---|---|---|
-| 🎹 Piano Tiles | Rhythm, 70 fast songs | [piano-tiles-android](https://github.com/minhasar/piano-tiles-android) |
-| 🏃 Go Run Jr | 3-lane runner, 8 levels | [go-run-jr-android](https://github.com/minhasar/go-run-jr-android) |
-| 💎 Jewel Grove | Match-3, 30 levels | [jewel-grove-android](https://github.com/minhasar/jewel-grove-android) |
-| 🧱 Brick Bash | Brick breaker, 24 levels | [brick-bash-android](https://github.com/minhasar/brick-bash-android) |
-| 🐍 Snake Safari | Snake, 15 levels + endless | [snake-safari-android](https://github.com/minhasar/snake-safari-android) |
-| ➡️ Arrow Escape | Arrow puzzle, 30 levels | [arrow-escape-android](https://github.com/minhasar/arrow-escape-android) |
-| 🀄 Tile Trio | Tile matching, 30 levels | [tile-trio-android](https://github.com/minhasar/tile-trio-android) |
-| 🫧 Bubble Reef | Bubble shooter, 30 levels | [bubble-reef-android](https://github.com/minhasar/bubble-reef-android) |
-| 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | [KOH](https://github.com/minhasar/KOH) |
+| Game | Genre | Download | Repo |
+|---|---|---|---|
+| 🎹 Piano Tiles | Rhythm, 70 fast songs | [⬇ APK](https://github.com/minhasar/piano-tiles-android/releases/download/v3.1/PianoTiles-v3.1.apk) | [piano-tiles-android](https://github.com/minhasar/piano-tiles-android) |
+| 🏃 Go Run Jr | 3-lane runner, 8 levels | [⬇ APK](https://github.com/minhasar/go-run-jr-android/releases/download/v2.1/GoRunJr-v2.1.apk) | [go-run-jr-android](https://github.com/minhasar/go-run-jr-android) |
+| 💎 Jewel Grove | Match-3, 30 levels | [⬇ APK](https://github.com/minhasar/jewel-grove-android/releases/download/v1.1/JewelGrove-v1.1.apk) | [jewel-grove-android](https://github.com/minhasar/jewel-grove-android) |
+| 🧱 Brick Bash | Brick breaker, 24 levels | [⬇ APK](https://github.com/minhasar/brick-bash-android/releases/download/v1.0/BrickBash-v1.0.apk) | [brick-bash-android](https://github.com/minhasar/brick-bash-android) |
+| 🐍 Snake Safari | Snake, 15 levels + endless | [⬇ APK](https://github.com/minhasar/snake-safari-android/releases/download/v1.0/SnakeSafari-v1.0.apk) | [snake-safari-android](https://github.com/minhasar/snake-safari-android) |
+| ➡️ Arrow Escape | Arrow puzzle, 30 levels | [⬇ APK](https://github.com/minhasar/arrow-escape-android/releases/download/v1.0/ArrowEscape-v1.0.apk) | [arrow-escape-android](https://github.com/minhasar/arrow-escape-android) |
+| 🀄 Tile Trio | Tile matching, 30 levels | [⬇ APK](https://github.com/minhasar/tile-trio-android/releases/download/v1.0/TileTrio-v1.0.apk) | [tile-trio-android](https://github.com/minhasar/tile-trio-android) |
+| 🫧 Bubble Reef | Bubble shooter, 30 levels | [⬇ APK](https://github.com/minhasar/bubble-reef-android/releases/download/v1.0/BubbleReef-v1.0.apk) | [bubble-reef-android](https://github.com/minhasar/bubble-reef-android) |
+| 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | — | [KOH](https://github.com/minhasar/KOH) |
 
 More games in the works — word, sort, stacking and slicing titles coming next.
 
