@@ -44,7 +44,7 @@ BuddyBoy install: download the zip, extract it, run `Buddy.exe` inside the extra
 
 ## 👤 Background
 
-- 18 years in enterprise IT — delivery, applications and data (Oracle, SQL/PL/SQL)
+- 18 years in enterprise IT — delivery, applications and data analysis, workflows and automation
 - PMP® certified, with a Master's in Data Science
 - Hobbyist AI vibe coder — I build AI workflows and agentic tools for automation, plus learning apps and ad-free games
 - Love gadgets and new technology
