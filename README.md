@@ -35,6 +35,7 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 | 🌈 Rainbow Bottles | Water sort puzzle, 40 levels | [⬇ APK](https://github.com/minhasar/rainbow-bottles-android/releases/download/v1.0/RainbowBottles-v1.0.apk) | [rainbow-bottles-android](https://github.com/minhasar/rainbow-bottles-android) |
 | 🏗️ Sky Stack | Tower timing, 15 levels + Endless | [⬇ APK](https://github.com/minhasar/sky-stack-android/releases/download/v1.0/SkyStack-v1.0.apk) | [sky-stack-android](https://github.com/minhasar/sky-stack-android) |
 | 🍉 Slice Splash | Fruit slice, 15 timed levels + Arcade | [⬇ APK](https://github.com/minhasar/slice-splash-android/releases/download/v1.0/SliceSplash-v1.0.apk) | [slice-splash-android](https://github.com/minhasar/slice-splash-android) |
+| 🧁 Tiny Bakery | Idle clicker bakery, 18 goals + prestige | [⬇ APK](https://github.com/minhasar/tiny-bakery-android/releases/download/v1.0/TinyBakery-v1.0.apk) | [tiny-bakery-android](https://github.com/minhasar/tiny-bakery-android) |
 | 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | — | [KOH](https://github.com/minhasar/KOH) |
 
 ✨ **New games and apps added daily** — check back often for fresh titles.
