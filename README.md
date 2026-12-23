@@ -1,4 +1,4 @@
-# Hi, I'm Minhas 👋
+# Hi, I'm Maximozzilla 👋
 
 Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery, applications and data. Currently exploring Forward Deployed Engineering (AI, customer-facing) and building apps on the side: ad-free games and apps, including learning apps and handy tools.
 
@@ -11,7 +11,7 @@ Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery,
 
 ## 🎮 NoPop — ad-free games and apps
 
-I'm building **NoPop**: free, ad-free Android games and apps for families.
+I'm building **NoPop by Maximozzilla**: free, ad-free Android games and apps for families.
 
 > **No ads. No popups. Just play.**
 
@@ -44,7 +44,7 @@ More games in the works — stacking and slicing titles coming next.
 
 BuddyBoy install: download the zip, extract it, run `Buddy.exe` inside the extracted folder.
 
-## 👤 Background
+## 👤 Background — Maximozzilla
 
 - 18 years in enterprise IT — delivery, applications and data analysis, workflows and automation
 - PMP® certified, with a Master's in Data Science
