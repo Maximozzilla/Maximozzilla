@@ -33,9 +33,11 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 | 🫧 Bubble Reef | Bubble shooter, 30 levels | [⬇ APK](https://github.com/minhasar/bubble-reef-android/releases/download/v1.0/BubbleReef-v1.0.apk) | [bubble-reef-android](https://github.com/minhasar/bubble-reef-android) |
 | 🔤 Word Wander | Word crossword, 40 travel levels | [⬇ APK](https://github.com/minhasar/word-wander-android/releases/download/v1.0/WordWander-v1.0.apk) | [word-wander-android](https://github.com/minhasar/word-wander-android) |
 | 🌈 Rainbow Bottles | Water sort puzzle, 40 levels | [⬇ APK](https://github.com/minhasar/rainbow-bottles-android/releases/download/v1.0/RainbowBottles-v1.0.apk) | [rainbow-bottles-android](https://github.com/minhasar/rainbow-bottles-android) |
+| 🏗️ Sky Stack | Tower timing, 15 levels + Endless | [⬇ APK](https://github.com/minhasar/sky-stack-android/releases/download/v1.0/SkyStack-v1.0.apk) | [sky-stack-android](https://github.com/minhasar/sky-stack-android) |
+| 🍉 Slice Splash | Fruit slice, 15 timed levels + Arcade | [⬇ APK](https://github.com/minhasar/slice-splash-android/releases/download/v1.0/SliceSplash-v1.0.apk) | [slice-splash-android](https://github.com/minhasar/slice-splash-android) |
 | 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | — | [KOH](https://github.com/minhasar/KOH) |
 
-✨ **New games and apps added daily** — more titles in the works, including stacking and slicing games coming next.
+✨ **New games and apps added daily** — check back often for fresh titles.
 
 ## 🛠️ Tools & companions
 
