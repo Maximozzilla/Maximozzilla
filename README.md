@@ -4,10 +4,10 @@ Enterprise IT professional based in Abu Dhabi, UAE — 18 years across delivery,
 
 ## 📚 Learning apps
 
-| App | What it is | Repo |
-|---|---|---|
-| 🎓 Prof. PM | PMP study aid — lessons, practice questions, weak-spots practice, achievements (offline, no data collected) | [BesTeam](https://github.com/minhasar/BesTeam) |
-| 🏫 ScoolDay | Learning games app for students — XP, levels and game scores, with a small progress backend | [ScoolDay](https://github.com/minhasar/ScoolDay) |
+| App | What it is | Download | Repo |
+|---|---|---|---|
+| 🎓 Prof. PM | PMP study aid — lessons, practice questions, weak-spots practice, achievements (offline, no data collected) | [⬇ APK v1.0](https://github.com/minhasar/BesTeam/releases/download/v1.0/ProfPM-v1.0.apk) | [BesTeam](https://github.com/minhasar/BesTeam) |
+| 🏫 ScoolDay | Learning games app for students — XP, levels and game scores, with a small progress backend | [⬇ APK v1.0](https://github.com/minhasar/ScoolDay/releases/download/v1.0/ScoolDay-v1.0.apk) | [ScoolDay](https://github.com/minhasar/ScoolDay) |
 
 ## 🎮 NoPop — ad-free games
 
