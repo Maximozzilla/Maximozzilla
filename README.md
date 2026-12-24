@@ -2,7 +2,7 @@
   <img src="banner.svg" alt="NoPop by Maximozzilla — Ad-free games and apps. No ads. No popups. Just play." width="100%">
 </p>
 
-<h2 align="center">Hi, I'm Maximozzilla 👋</h2>
+<h2 align="center"> I'm not Ironman , I am Maximozzilla 👋</h2>
 
 <p align="center">
   Hobbyist AI vibe coder. Love gadgets and new technology, build AI workflows<br>
