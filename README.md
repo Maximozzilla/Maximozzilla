@@ -5,7 +5,7 @@
 <h2 align="center">Hi, I'm Maximozzilla 👋</h2>
 
 <p align="center">
-  Hobbyist AI vibe coder. I love gadgets and new technology, build AI workflows<br>
+  Hobbyist AI vibe coder. Love gadgets and new technology, build AI workflows<br>
   and agentic tools for automation — and share free, ad-free games and apps here for anyone to use.
 </p>
 
