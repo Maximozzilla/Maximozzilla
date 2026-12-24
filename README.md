@@ -53,6 +53,7 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 |---|---|---|---|
 | 🐾 BuddyBoy | Desktop pet for Windows (PC) — watches your PC's health and reacts to it | [⬇ Windows zip v1.0.11](https://github.com/minhasar/BuddyBoy/releases/download/v1.0.11/Buddy-1.0.11-windows.zip) | [BuddyBoy](https://github.com/minhasar/BuddyBoy) |
 | 📺 MiLauncher | "Mi Home" Android launcher (landscape, TV-friendly) | — | [MiLauncher](https://github.com/minhasar/MiLauncher) |
+| 🛍️ NoPop Store | Every NoPop game and app in one place — catalogue, update alerts, one-tap install | [⬇ APK v1.0](https://github.com/minhasar/nopop-store-android/releases/download/v1.0/NoPopStore-v1.0.apk) | [nopop-store-android](https://github.com/minhasar/nopop-store-android) |
 | 📱 PhoneSummary | Phone summary Android app — battery, storage, memory, network and device info | [⬇ APK v1.0](https://github.com/minhasar/PhoneSummary/releases/download/v1.0/PhoneSummary-v1.0.apk) | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
 | 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 
