@@ -42,6 +42,7 @@ Download on your phone: **[minhasar.github.io/nopop](https://minhasar.github.io/
 | 🏴‍☠️ Catapult Cove | Physics catapult, 30 levels, toppling forts | [⬇ APK](https://github.com/minhasar/catapult-cove-android/releases/download/v1.0/CatapultCove-v1.0.apk) | [catapult-cove-android](https://github.com/minhasar/catapult-cove-android) |
 | 🏀 Hoop Hero | Basketball flick shots, 24 courts, swish streaks | [⬇ APK](https://github.com/minhasar/hoop-hero-android/releases/download/v1.0/HoopHero-v1.0.apk) | [hoop-hero-android](https://github.com/minhasar/hoop-hero-android) |
 | 🔴 Checkers Cove | Checkers vs computer, 3 difficulties, hints, pass-and-play | [⬇ APK](https://github.com/minhasar/checkers-cove-android/releases/download/v1.0/CheckersCove-v1.0.apk) | [checkers-cove-android](https://github.com/minhasar/checkers-cove-android) |
+| ♠️ Card Cove | Klondike solitaire, draw 1/3, daily deal, hints, undo | [⬇ APK](https://github.com/minhasar/card-cove-android/releases/download/v1.0/CardCove-v1.0.apk) | [card-cove-android](https://github.com/minhasar/card-cove-android) |
 | 👑 Kingdom of Heaven | Medieval kingdom builder / strategy (offline, no ads) | — | [KOH](https://github.com/minhasar/KOH) |
 
 ✨ **New games and apps added daily** — check back often for fresh titles.
