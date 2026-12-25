@@ -103,6 +103,7 @@
 | <img src="icons/prof-pm.png" width="48" height="48" alt="Prof. PM"> | **Prof. PM** | PMP study aid — lessons, practice questions, weak-spot tracking | [⬇ APK](https://github.com/maximozzilla/BesTeam/releases/download/v1.0/ProfPM-v1.0.apk) · [Repo](https://github.com/maximozzilla/BesTeam) |
 | <img src="icons/scoolday.png" width="48" height="48" alt="ScoolDay"> | **ScoolDay** | Student learning games — XP, levels and game scores | [⬇ APK](https://github.com/maximozzilla/ScoolDay/releases/download/v1.0/ScoolDay-v1.0.apk) · [Repo](https://github.com/maximozzilla/ScoolDay) |
 | <img src="https://raw.githubusercontent.com/maximozzilla/nopop/main/icons/star-habits.png" width="48" height="48" alt="Star Habits"> | **Star Habits** | Kids habit tracker — daily stars, weekly chart, badges, parent PIN | [⬇ APK](https://github.com/maximozzilla/star-habits-android/releases/download/v1.0/StarHabits-v1.0.apk) · [Repo](https://github.com/maximozzilla/star-habits-android) |
+| <img src="https://raw.githubusercontent.com/maximozzilla/nopop/main/icons/agent-flow-lab.png" width="48" height="48" alt="Agent Flow Lab"> | **Agent Flow Lab** | Learn AI-agent workflows — chain steps, offline simulation, export JSON; no account or API key | [⬇ APK](https://github.com/maximozzilla/agent-flow-lab-android/releases/download/v1.0/AgentFlowLab-v1.0.apk) · [Repo](https://github.com/maximozzilla/agent-flow-lab-android) |
 
 
 ## 💡 Interests & goal
